@@ -3,9 +3,348 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Welcome to Payoo</title>
+    <link rel="icon" type="image/x-icon" href="image/logo.png" />
+    <link rel="stylesheet" href="style/main.css" />
+    <!-- connecting the tailwind css-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- connecting the daisy ui-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- connecting the google font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lobster&family=Manrope:wght@200..800&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
   </head>
-  <body>
-    <h1>I am the Homepage</h1>
+  <body class="outfit bg-[#f4f5f7] border-1 border-[#f4F5f7]">
+    <header>
+      <!-- Navigation bar styling  -->
+      <nav
+        class="border-b-1 border-gray-400 min-h-[50px] max-w-3xl mx-auto flex items-center justify-between p-"
+      >
+        <!-- logo container div  -->
+        <div class="flex items-center gap-4">
+          <img src="image/Group.png" alt="group_png" />
+          <!-- logo container div description  -->
+          <div>
+            <h3 class="font-bold">$<span id="balance">45000</span></h3>
+            <p class="text-[#08080880]">Available Balance</p>
+          </div>
+        </div>
+        <!-- logout button div  -->
+        <div>
+          <button class="btn text-[#08080880] border-gray-200">
+            <i
+              class="fa-solid fa-right-from-bracket rotate-180 text-gray-700"
+            ></i>
+            Logout
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main class="max-w-3xl mx-auto my-[30px]">
+      <section class="bg-white p-4 rounded-xl">
+        <section class="title p-4">
+          <h3 class="text-2xl font-bold">🔥 Welcome to Payooo!</h3>
+          <p class="max-w-[400px]">
+            Enjoy easy and convenient financial services with us. Cashout charge
+            is low and its fun!
+          </p>
+        </section>
+        <section class="transaction my-[30px]">
+          <div class="transaction_container grid grid-cols-3 gap-5">
+            <!-- Add money Div  -->
+            <div
+              class="border p-4 flex flex-col items-center justify-center gap-4 py-8 rounded-2xl border-gray-300 shadow-sm transition-transform duration-300 hover:scale-105 hover:shadow-md hover:border-blue-400 cursor-pointer"
+            >
+              <img src="image/wallet1.png" alt="" />
+              <p>Add Money</p>
+            </div>
+            <!-- Cashout DIv  -->
+            <div
+              class="border p-4 flex flex-col items-center justify-center gap-4 py-8 rounded-2xl border-gray-300 shadow-sm transition-transform duration-300 hover:scale-105 hover:shadow-md hover:border-blue-400 cursor-pointer"
+            >
+              <img src="image/send1.png" alt="" />
+              <p>Cashout</p>
+            </div>
+            <!-- Transfar Money  -->
+            <div
+              class="border p-4 flex flex-col items-center justify-center gap-4 py-8 rounded-2xl border-gray-300 shadow-sm transition-transform duration-300 hover:scale-105 hover:shadow-md hover:border-blue-400 cursor-pointer"
+            >
+              <img src="image/money1.png" alt="" />
+              <p>Transfar Money</p>
+            </div>
+            <!-- Bonus DIv  -->
+            <div
+              class="border p-4 flex flex-col items-center justify-center gap-4 py-8 rounded-2xl border-gray-300 shadow-sm transition-transform duration-300 hover:scale-105 hover:shadow-md hover:border-blue-400 cursor-pointer"
+            >
+              <img src="image/bonus1.png" alt="" />
+              <p>Get Bonus</p>
+            </div>
+            <!-- Paying Bill div  -->
+            <div
+              class="border p-4 flex flex-col items-center justify-center gap-4 py-8 rounded-2xl border-gray-300 shadow-sm transition-transform duration-300 hover:scale-105 hover:shadow-md hover:border-blue-400 cursor-pointer"
+            >
+              <img src="image/purse1.png" alt="" />
+              <p>Pay Bill</p>
+            </div>
+            <!-- Transaction Bill  -->
+            <div
+              class="border p-4 flex flex-col items-center justify-center gap-4 py-8 rounded-2xl border-gray-300 shadow-sm transition-transform duration-300 hover:scale-105 hover:shadow-md hover:border-blue-400 cursor-pointer"
+            >
+              <img src="image/transaction1.png" alt="" />
+              <p>Transaction</p>
+            </div>
+          </div>
+        </section>
+      </section>
+      <!-- From Section  -->
+      <section class="all-form-section">
+        <!-- Add money Section -->
+        <section class="my-[40px]">
+          <h1 class="font-bold my-2">Add Money</h1>
+          <form class="bg-white rounded-2xl p-8">
+            <!-- selecting the bank  -->
+            <div>
+              <h1 class="text-gray-400">Select A Bank</h1>
+              <select
+                class="w-full p-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                id="add_bank"
+              >
+                <option disabled selected>Select A Bank</option>
+                <option>Dutch Bangla Bank</option>
+                <option>Sonali Bank</option>
+                <option>Agrani Bank Limited</option>
+              </select>
+            </div>
+            <!-- Account Number -->
+            <div class="my-4">
+              <label for="acc_number" class="block text-gray-400"
+                >Back Account Number</label
+              >
+              <input
+                type="text"
+                name="acc_number"
+                id="acc_number"
+                placeholder="Enter 11 digit account number"
+                minlength="11"
+                maxlength="11"
+                class="w-full p-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                required
+              />
+            </div>
+            <!-- Amount to be Added -->
+            <div>
+              <label for="add_amount" class="block text-gray-400"
+                >Amount to Add</label
+              >
+              <input type="text" name="add_amount" id="add_amount"
+              placeholder="Amount to Withdraw" class="w-full p-2 rounded-md
+              border border-gray-300 focus:outline-none focus:ring-2
+              focus:ring-blue-500" required
+            </div>
+            <!-- Pin Number  -->
+            <div>
+              <label for="add_pin_number" class="block text-gray-400"
+                >Pin Number</label
+              >
+              <input type="password" name="pin_number" id="add_pin_number"
+              placeholder="4 digit pin number" minlength="4" maxlength="4"
+              class="w-full p-2 rounded-md border border-gray-300
+              focus:outline-none focus:ring-2 focus:ring-blue-500" required
+            </div>
+            <button
+              type="button"
+              class="w-full bg-blue-700 rounded-md p-2 text-white font-bold mt-4 transition-all hover:bg-blue-900 duration-200"
+              id="btn-add-money"
+            >
+              Add Money
+            </button>
+          </form>
+        </section>
+        <!-- Cashout Section  -->
+        <section class="my-[40px] hidden">
+          <h1 class="font-bold my-2">Cash Out</h1>
+          <form class="bg-white rounded-2xl p-8">
+            <!-- Agent Number -->
+            <div class="my-4">
+              <label for="agent_number" class="block text-gray-400"
+                >Agent Number</label
+              >
+              <input
+                type="text"
+                name="agent_number"
+                id="agent_number"
+                placeholder="Enter 11 digit number"
+                minlength="11"
+                maxlength="11"
+                class="w-full p-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <!-- Amount -->
+            <div class="my-4">
+              <label for="amount" class="block text-gray-400">Amount</label>
+              <input type="text" name="amount" id="amount" placeholder="amount"
+              class="w-full p-2 rounded-md border border-gray-300
+              focus:outline-none focus:ring-2 focus:ring-blue-500"
+            </div>
+            <!-- Pin Number -->
+            <div class="my-4">
+              <label for="pin_number" class="block text-gray-400"
+                >Pin Number</label
+              >
+              <input type="text" name="pin_number" id="pin_number"
+              placeholder="4 digit Pin Number" class="w-full p-2 rounded-md
+              border border-gray-300 focus:outline-none focus:ring-2
+              focus:ring-blue-500" maxlength="4" minlength="4"
+            </div>
+
+            <button
+              type="button"
+              class="w-full bg-blue-700 rounded-md p-2 text-white font-bold mt-4 transition-all hover:bg-blue-900 duration-200"
+            >
+              Withdraw Money
+            </button>
+          </form>
+        </section>
+        <!-- transfar Money Section  -->
+        <section class="my-[40px] hidden">
+          <h1 class="font-bold my-2">Transfar Money</h1>
+          <form class="bg-white rounded-2xl p-8">
+            <!-- Agent Number -->
+            <div class="my-4">
+              <label for="user_number" class="block text-gray-400"
+                >User Account Number</label
+              >
+              <input
+                type="text"
+                name="user_number"
+                id="user_number"
+                placeholder="Enter 11 digit number"
+                minlength="11"
+                maxlength="11"
+                class="w-full p-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <!-- Amount -->
+            <div class="my-4">
+              <label for="amount" class="block text-gray-400">Amount</label>
+              <input type="text" name="amount" id="amount" placeholder="amount"
+              class="w-full p-2 rounded-md border border-gray-300
+              focus:outline-none focus:ring-2 focus:ring-blue-500"
+            </div>
+            <!-- Pin Number -->
+            <div class="my-4">
+              <label for="pin_number" class="block text-gray-400"
+                >Pin Number</label
+              >
+              <input type="text" name="pin_number" id="pin_number"
+              placeholder="4 digit Pin Number" class="w-full p-2 rounded-md
+              border border-gray-300 focus:outline-none focus:ring-2
+              focus:ring-blue-500" maxlength="4" minlength="4"
+            </div>
+
+            <button
+              type="button"
+              class="w-full bg-blue-700 rounded-md p-2 text-white font-bold mt-4 transition-all hover:bg-blue-900 duration-200"
+            >
+              Send Now
+            </button>
+          </form>
+        </section>
+        <!-- Bonus Section  -->
+        <section class="hidden">
+          <h1 class="font-bold my-2">Get Bonus</h1>
+          <form class="bg-white rounded-2xl p-8">
+            <!-- Agent Number -->
+            <div class="my-4">
+              <label for="bonus" class="block text-gray-400"
+                >Enter Bonus Coupon</label
+              >
+              <input
+                type="text"
+                name="bonus"
+                id="bonus"
+                placeholder="Enter Your Bonus Coupon"
+                class="w-full p-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <button
+              type="button"
+              class="w-full bg-blue-700 rounded-md p-2 text-white font-bold mt-4 transition-all hover:bg-blue-900 duration-200"
+            >
+              Get Bonus
+            </button>
+          </form>
+        </section>
+        <!-- Pay Bill Section  -->
+        <section class="my-[40px] hidden">
+          <h1 class="font-bold my-2">Pay Bill</h1>
+          <form class="bg-white rounded-2xl p-8">
+            <div>
+              <h1 class="text-gray-400">Select to Pay</h1>
+              <select
+                class="w-full p-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              >
+                <option disabled selected>Select</option>
+                <option>Bkash</option>
+                <option>Nagad</option>
+                <option>Rocket</option>
+              </select>
+            </div>
+            <!-- Selet to pay Bill  -->
+            <div class="my-4">
+              <label for="biller_acc" class="block text-gray-400"
+                >Enter Biller Account Number</label
+              >
+              <input
+                type="text"
+                name="biller_acc"
+                id="biller_acc"
+                placeholder="Enter Account Number"
+                class="w-full p-2 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+            <div class="my-4">
+              <label for="amount" class="block text-gray-400">Amount</label>
+              <input type="text" name="amount" id="amount" placeholder="amount"
+              class="w-full p-2 rounded-md border border-gray-300
+              focus:outline-none focus:ring-2 focus:ring-blue-500"
+            </div>
+            <!-- Pin Number -->
+            <div class="my-4">
+              <label for="pin_number" class="block text-gray-400"
+                >Pin Number</label
+              >
+              <input type="text" name="pin_number" id="pin_number"
+              placeholder="4 digit Pin Number" class="w-full p-2 rounded-md
+              border border-gray-300 focus:outline-none focus:ring-2
+              focus:ring-blue-500" maxlength="4" minlength="4"
+            </div>
+            <button
+              type="button"
+              class="w-full bg-blue-700 rounded-md p-2 text-white font-bold mt-4 transition-all hover:bg-blue-900 duration-200"
+            >
+              Get Bonus
+            </button>
+          </form>
+        </section>
+        <!-- Transaction Section  -->
+        <section></section>
+      </section>
+    </main>
+    <!-- linking the script  -->
+    <script src="js/main.js"></script>
   </body>
 </html>
