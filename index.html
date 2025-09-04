@@ -43,6 +43,9 @@
           id="phn_number"
           class="w-full p-2 rounded-[20px] bg-[#f4f5f7] border-none focus:outline-none focus:ring-2 focus:ring-blue-400 placeholder:text-sm"
           placeholder="Enter Your Number"
+          required
+          minlength="11"
+          maxlength="11"
         />
       </div>
       <div class="my-4">
@@ -55,11 +58,15 @@
           id="pin_number"
           class="w-full p-2 rounded-[20px] bg-[#f4f5f7] border-none focus:outline-none focus:ring-2 focus:ring-blue-400 placeholder:text-sm"
           placeholder="Enter 4 Digit Pin"
+          maxlength="4"
+          minlength="4"
+          required
         />
       </div>
       <div>
         <!-- Login Button  -->
         <button
+          type="submit"
           class="border w-full py-1 bg-[#0974f2] text-white font-semibold rounded-[20px]"
           id="login-btn"
         >
